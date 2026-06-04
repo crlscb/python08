@@ -39,14 +39,15 @@ if __name__ == "__main__":
     print("Generating visualization...")
     print()
 
-    data = np.random.randint(0, 100, 1000)
+    data = np.random.randint(0, 100, 50)
 
     table = pd.DataFrame(data, columns=["power"])
-    print(table.head())
+    print(table.head(20))
+    print(table.tail())
     print()
     print(f"Average power: {table['power'].mean()}")
 
-    plt.plot(data)
+    plt.scatter(range(len(data)), data)
     plt.title("Matrix Power Levels")
     plt.xlabel("Data Point")
     plt.ylabel("Power")
