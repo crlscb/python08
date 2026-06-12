@@ -41,8 +41,8 @@ if __name__ == "__main__":
 
         print("To enter the construct, run:")
         print("python -m venv matrix_venv")
-        print("source matrix_env/bin/activate # On Unix")
-        print(r"matrix_env\Scripts\activate # On Windows")
+        print("source matrix_venv/bin/activate # On Unix")
+        print(r"matrix_venv\Scripts\activate # On Windows")
         print()
 
         print("Then run this program again.")

@@ -5,7 +5,7 @@ description = "Matrix data analysis program"
 authors = ["cescobio"]
 
 [tool.poetry.dependencies]
-python = "^3.12"
-pandas = "^2.0"
-numpy = "^2.0"
-matplotlib = "^3.0"
+python = "^3.10"
+pandas = "^2.1.0"
+numpy = "^1.26.4"
+matplotlib = "^3.7"
